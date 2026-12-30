@@ -1,5 +1,5 @@
 Name:       fabric-bar-deps
-Version:    1.1
+Version:    1.2
 Release:    1%{?dist}
 Summary:    Dependencies for my Hyprland rice and fabric-bar
 License:    MIT
@@ -32,10 +32,6 @@ Requires:   git
 Requires:   stow
 Requires:   python3
 Requires:   python3-devel
-Requires:   python3-pip
-Requires:   python3-gobject
-Requires:   python3-cairo
-Requires:   python3-loguru
 Requires:   gcc
 Requires:   pkgconf
 Requires:   gtk3-devel
@@ -47,6 +43,9 @@ Requires:   gobject-introspection-devel
 Requires:   NetworkManager-libnm-devel
 Requires:   dbus-devel
 Requires:   glace
+Requires:   uv
+Requires:   jq
+Requires:   alsa-utils
 
 %description
 Meta-package for my Hyprland rice.
