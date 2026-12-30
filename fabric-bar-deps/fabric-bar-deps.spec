@@ -1,5 +1,5 @@
 Name:       fabric-bar-deps
-Version:    1.0
+Version:    1.1
 Release:    1%{?dist}
 Summary:    Dependencies for my Hyprland rice and fabric-bar
 License:    MIT
@@ -46,6 +46,7 @@ Requires:   glib2
 Requires:   gobject-introspection-devel
 Requires:   NetworkManager-libnm-devel
 Requires:   dbus-devel
+Requires:   glace
 
 %description
 Meta-package for my Hyprland rice.
